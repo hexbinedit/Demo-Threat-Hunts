@@ -1,6 +1,6 @@
 # Demo Threat Hunts
 
-A structured collection of demonstration threat hunt packages organized by platform and environment. This repository is intended as a learning resource, reference library, and starting point for analysts building or refining threat hunting capabilities in their own environments.
+A structured collection of demonstration threat hunt packages organized by platform and environment. This repository is intended as a learning resource, reference library, and starting point for building or refining threat hunting capabilities in their own environments.
 
 ---
 
